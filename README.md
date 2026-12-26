@@ -114,12 +114,12 @@ The analysis distinguishes between revenue generation and profit contribution. I
 
 This page investigates the relationship between discount levels and business profitability.
 
-<img width="618" height="345" alt="Screenshot 2026-12-18 203112" src="https://github.com/user-attachments/assets/ad1dee9e-2556-4f71-b511-e582086d3a31" />
+<img width="622" height="350" alt="Screenshot 2026-12-26 184539" src="https://github.com/user-attachments/assets/5f534b7a-1f1b-4eac-a2bd-0dbb5366ced1" />
 
 It includes:
 
+- Total Sales vs Discount Levels
 - Discount Levels vs Profitability
-- Profit by Discount
 - Year filter
 - Product Category filter
 
